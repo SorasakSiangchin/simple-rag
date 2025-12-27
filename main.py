@@ -136,4 +136,4 @@ def get_db_status() -> str:
 
 if __name__ == "__main__":
     init_chroma()
-    mcp.run("stdio");
+    mcp.run("streamable-http");
